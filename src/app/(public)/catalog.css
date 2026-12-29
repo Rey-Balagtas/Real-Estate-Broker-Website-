@@ -1,0 +1,318 @@
+.property-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px 26px;
+}
+.property-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #e3e4e5;
+  box-shadow: 0 4px 13px #172a4006;
+  transition: box-shadow 0.25s;
+}
+.property-card:hover {
+  box-shadow: 0 12px 30px #0b254114;
+}
+.card-visual {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1.55;
+  overflow: hidden;
+  background: var(--gray);
+}
+.card-visual > a {
+  position: absolute;
+  inset: 0;
+}
+.card-visual > a:focus-visible {
+  outline-offset: -4px;
+  z-index: 1;
+}
+.card-visual > a:after {
+  content: "";
+  position: absolute;
+  inset: 65% 0 0;
+  background: linear-gradient(transparent, #091d346b);
+}
+.property-tag {
+  padding: 6px 12px;
+  display: inline-block;
+  background: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 550;
+  color: white;
+  border-radius: 4px;
+  line-height: 1.4;
+}
+.card-visual .property-tag {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  pointer-events: none;
+}
+.property-tag.rent {
+  background: #215044;
+}
+.save-btn {
+  position: absolute;
+  right: 15px;
+  top: 14px;
+  background: white;
+  color: var(--navy);
+  width: 37px;
+  height: 37px;
+  box-shadow: 0 2px 8px #0002;
+}
+.save-btn:hover,
+.save-btn[aria-pressed="true"] {
+  color: #a34543;
+  background: white;
+}
+.carousel-arrow {
+  background: #fffe;
+  box-shadow: 0 4px 12px #0002;
+  color: var(--navy);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  opacity: 0;
+}
+.carousel-arrow.previous {
+  left: 12px;
+}
+.carousel-arrow.next {
+  right: 12px;
+}
+.card-visual:hover .carousel-arrow,
+.carousel-arrow:focus-visible {
+  opacity: 1;
+}
+.carousel-dots {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 8px;
+  display: flex;
+  max-width: 88%;
+  justify-content: center;
+}
+.carousel-dots button {
+  width: 15px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+}
+.carousel-dots button:before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #ffffff8f;
+  border-radius: 100%;
+}
+.carousel-dots button[aria-pressed="true"]:before {
+  background: white;
+  width: 8px;
+  height: 8px;
+}
+.card-info {
+  padding: 20px 21px 15px;
+  min-width: 0;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+.card-price {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 1.35rem;
+  font-weight: 630;
+  letter-spacing: -0.035em;
+  color: var(--navy);
+  flex-wrap: wrap;
+}
+.card-price small {
+  font-size: 0.78rem;
+  letter-spacing: 0;
+  color: var(--muted);
+  font-weight: 400;
+}
+.card-price .sample-label {
+  margin-left: auto;
+}
+.card-info h3 {
+  font: 500 clamp(1.18rem, 1.55vw, 1.48rem)/1.32 var(--display);
+  letter-spacing: -0.02em;
+  margin: 6px 0 9px;
+  overflow-wrap: anywhere;
+}
+.card-info a:hover {
+  color: #876330;
+}
+.card-place,
+.card-specs,
+.card-specs > span,
+.card-bottom,
+.card-bottom a {
+  display: flex;
+  align-items: center;
+}
+.card-place {
+  gap: 6px;
+  font-size: 0.85rem;
+  color: #5d6875;
+}
+.card-specs {
+  margin: 18px 0 17px;
+  gap: 10px 15px;
+  flex-wrap: wrap;
+  font-size: 0.79rem;
+  color: #3f5063;
+}
+.card-specs > span {
+  gap: 4px;
+  white-space: nowrap;
+}
+.card-specs svg {
+  width: 17px;
+  height: 17px;
+  margin-right: 2px;
+  stroke-width: 1.65;
+}
+.card-bottom {
+  margin-top: auto;
+  border-top: 1px solid var(--gray);
+  padding-top: 14px;
+  justify-content: space-between;
+}
+.card-bottom a,
+.card-bottom button {
+  font-size: 0.82rem;
+  color: var(--navy);
+  gap: 6px;
+  font-weight: 550;
+}
+.card-bottom button {
+  font-weight: 450;
+  color: var(--muted);
+}
+.property-list {
+  display: grid;
+  gap: 21px;
+}
+.property-row {
+  display: grid;
+  grid-template-columns: 36% 1fr;
+}
+.property-row .card-visual {
+  aspect-ratio: auto;
+  min-height: 240px;
+}
+.property-row .card-info {
+  padding: 25px 28px;
+}
+@media (hover: none) {
+  .carousel-arrow {
+    opacity: 0.9;
+  }
+}
+@media (max-width: 1240px) {
+  .card-specs {
+    gap: 10px;
+  }
+  .card-specs span span:not(.sr-only) {
+    display: none;
+  }
+  .property-grid {
+    gap: 22px 18px;
+  }
+  .card-info {
+    padding-inline: 17px;
+  }
+  .card-price {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 940px) {
+  .property-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .property-row {
+    grid-template-columns: 41% 1fr;
+  }
+}
+@media (max-width: 700px) {
+  .property-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .card-info h3 {
+    font-size: 1.29rem;
+  }
+  .card-visual {
+    aspect-ratio: 1.51;
+  }
+  .card-specs {
+    font-size: 0.81rem;
+    gap: 15px;
+  }
+  .card-info {
+    padding: 16px 17px;
+  }
+  .card-info .card-price {
+    font-size: 1.27rem;
+  }
+  .property-row {
+    display: grid;
+    grid-template-columns: 37% 1fr;
+  }
+  .property-row .card-visual {
+    min-height: 150px;
+  }
+  .property-row .card-info {
+    padding: 12px;
+  }
+  .property-row .card-info h3 {
+    font-size: 1.03rem;
+  }
+  .property-row .card-price {
+    font-size: 1rem;
+  }
+  .property-row .card-place {
+    font-size: 0.75rem;
+    align-items: flex-start;
+  }
+  .property-row .card-specs {
+    font-size: 0.72rem;
+    gap: 6px;
+    margin-block: 10px;
+  }
+  .property-row .card-specs svg {
+    width: 14px;
+  }
+  .property-row .property-tag,
+  .property-row .carousel-arrow {
+    display: none;
+  }
+  .property-row .save-btn {
+    top: 8px;
+    right: 8px;
+    width: 31px;
+    height: 31px;
+  }
+  .property-row .card-bottom {
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .property-row .card-bottom > * {
+    font-size: 0.74rem;
+  }
+  .property-row .sample-label {
+    display: none;
+  }
+}

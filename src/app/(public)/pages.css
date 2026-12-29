@@ -1,0 +1,636 @@
+.narrow-page,
+.legal-copy {
+  min-height: 70vh;
+  max-width: 1170px;
+  padding-block: 64px 90px;
+}
+.legal-copy {
+  max-width: 800px;
+}
+.legal-copy p {
+  margin-top: 34px;
+  white-space: pre-line;
+}
+.page-intro {
+  margin-bottom: 40px;
+  max-width: 780px;
+}
+.page-intro p,
+.editorial-split p,
+.sell-layout > div > p,
+.contact-layout > div > p,
+.quiz-send p {
+  font-size: 1.02rem;
+  color: var(--muted);
+  margin-top: 16px;
+}
+.editorial-split,
+.sell-layout,
+.contact-layout,
+.quiz,
+.quiz-send,
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+  align-items: center;
+}
+.editorial-split h1 {
+  font-size: clamp(2.5rem, 4.1vw, 4rem);
+}
+.editorial-split .actions {
+  margin-top: 29px;
+  gap: 24px;
+}
+.underlink {
+  font-size: 0.88rem;
+  color: #566373;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  display: inline-flex;
+  margin-top: 20px;
+}
+.editorial-photo {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 1.14;
+}
+.sell-layout,
+.contact-layout,
+.booking-layout {
+  align-items: start;
+}
+.sell-layout {
+  grid-template-columns: 0.78fr 1.22fr;
+}
+.sell-layout h1,
+.contact-layout h1 {
+  font-size: clamp(2.34rem, 3.8vw, 3.65rem);
+}
+.sell-layout .inline-icon {
+  color: var(--navy);
+  margin: 28px 0;
+  font-size: 0.89rem;
+  align-items: start;
+}
+.sell-layout .inline-icon svg {
+  color: #836337;
+  margin-top: 3px;
+}
+.sell-layout .editorial-photo {
+  aspect-ratio: 1.45;
+}
+.sell-layout > div:first-child {
+  position: sticky;
+  top: 35px;
+}
+.narrow-page .panel > h2 {
+  font-size: clamp(1.6rem, 2.1vw, 2rem);
+  margin-bottom: 22px;
+}
+.contact-lines {
+  display: grid;
+  gap: 15px;
+  margin: 26px 0 20px;
+  font-size: 0.95rem;
+}
+.contact-lines a,
+.contact-lines span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.contact-lines > a svg,
+.contact-lines > span svg {
+  width: 20px;
+  color: #997342;
+}
+.contact-lines a:hover,
+.contact-lines .social-links {
+  color: #796039;
+}
+.contact-layout .leaflet-map {
+  height: 280px;
+}
+.contact-layout > div > .note {
+  font-size: 0.82rem;
+  color: #8a6027;
+}
+.form-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.request-form .btn {
+  min-height: 49px;
+}
+.request-success {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 34px 0;
+  overflow-wrap: anywhere;
+}
+.request-success > svg {
+  color: #346d57;
+}
+.request-success h3 {
+  font: 500 1.6rem var(--display);
+}
+.request-success .text-link {
+  margin-top: 16px;
+}
+.booking-layout {
+  gap: 24px;
+}
+.booking-layout .stack {
+  align-content: start;
+  gap: 21px;
+}
+.booking-layout .panel h2 {
+  margin: 0;
+}
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+.slot-grid button,
+.choice-list button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  color: var(--navy);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  min-height: 43px;
+  font-size: 0.85rem;
+}
+.slot-grid button[aria-pressed="true"],
+.choice-list button[aria-pressed="true"] {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: white;
+}
+.slot-grid button:hover,
+.choice-list button:hover {
+  border-color: var(--gold);
+}
+.quiz {
+  background: white;
+  min-height: 520px;
+  border: 1px solid var(--gray);
+  border-radius: 12px;
+  overflow: hidden;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 0;
+  box-shadow: var(--shadow);
+  align-items: stretch;
+}
+.quiz-photo {
+  position: relative;
+  display: flex;
+  align-items: end;
+  isolation: isolate;
+}
+.quiz-photo:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 15%, #081f39c9);
+}
+.quiz-photo h1 {
+  color: white;
+  font-size: clamp(2.25rem, 3.6vw, 3.45rem);
+  letter-spacing: -0.02em;
+  padding: 11%;
+  position: relative;
+  z-index: 2;
+}
+.quiz-body {
+  padding: clamp(25px, 4vw, 68px);
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  min-width: 0;
+}
+.quiz-body h2 {
+  font-size: clamp(1.72rem, 2.3vw, 2.45rem);
+  margin-bottom: 28px;
+}
+.quiz-body .amenities-checks {
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 25px;
+}
+.progress-label,
+.quiz-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.progress-label {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.progress-label progress {
+  height: 5px;
+  border: none;
+  border-radius: 6px;
+  overflow: hidden;
+  width: 57%;
+  accent-color: var(--gold);
+}
+.progress-label progress::-webkit-progress-bar {
+  background: #eee;
+}
+.progress-label progress::-webkit-progress-value {
+  background: var(--gold);
+}
+.quiz-actions {
+  margin-top: auto;
+}
+.choice-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.choice-list button {
+  justify-content: space-between;
+  text-align: left;
+  padding: 12px 16px;
+}
+.quiz-results h1 {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+}
+.quiz-results .property-grid {
+  margin: 28px 0;
+}
+.quiz-send {
+  margin-top: 55px;
+  align-items: start;
+}
+.quiz-send h2 {
+  font-size: 2rem;
+}
+.mortgage {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+.mortgage-panels {
+  display: grid;
+  grid-template-columns: 0.87fr 1.13fr;
+  gap: 22px;
+}
+.mortgage-inputs,
+.mortgage-results {
+  padding: clamp(22px, 2.45vw, 38px);
+  border: 1px solid var(--gray);
+  border-radius: 10px;
+  background: white;
+  min-width: 0;
+  box-shadow: var(--shadow);
+}
+.mortgage-inputs h3 {
+  font: 500 1.65rem var(--display);
+}
+.loan-input + .loan-input {
+  margin-top: 26px;
+}
+.loan-input label,
+.loan-value,
+.loan-total,
+.breakdown-key button > span,
+.schedule-toggle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.loan-input label,
+.loan-total,
+.schedule-toggle {
+  justify-content: space-between;
+}
+.loan-input label {
+  font-size: 0.93rem;
+  color: var(--navy);
+  font-weight: 500;
+}
+.loan-value {
+  border-radius: 5px;
+  border: 1px solid #d6dade;
+  padding: 8px 12px;
+  color: #59697b;
+  max-width: 57%;
+}
+.loan-value:focus-within {
+  outline: 2px solid var(--gold);
+}
+.loan-input input[type="number"] {
+  min-width: 0;
+  width: 110px;
+  text-align: right;
+  outline: none;
+  color: var(--navy);
+  appearance: textfield;
+  font-variant-numeric: tabular-nums;
+}
+.loan-input input[type="number"]::-webkit-inner-spin-button {
+  appearance: none;
+}
+.loan-input input[type="range"] {
+  display: block;
+  width: 100%;
+  height: 5px;
+  cursor: pointer;
+  accent-color: var(--navy);
+  margin-top: 16px;
+}
+.mortgage-results {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.payment-total {
+  color: var(--navy);
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--gray);
+}
+.payment-total span {
+  font-size: 0.91rem;
+  color: var(--muted);
+}
+.payment-total strong {
+  display: block;
+  font-size: clamp(1.7rem, 2.7vw, 2.5rem);
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+}
+.breakdown {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 0;
+}
+.payment-chart,
+.chart-loading {
+  width: 178px;
+  height: 178px;
+  position: relative;
+  flex-shrink: 0;
+}
+.payment-chart > span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  pointer-events: none;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+.payment-chart b {
+  color: var(--navy);
+  font-size: 1.06rem;
+}
+.breakdown-key {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.breakdown-key button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+  border-radius: 5px;
+  font-size: 0.82rem;
+  color: #526072;
+  text-align: left;
+  padding: 7px;
+}
+.breakdown-key button:hover,
+.breakdown-key button[aria-pressed="true"] {
+  background: #f3f4f5;
+}
+.breakdown-key button i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+.breakdown-key button b {
+  font-weight: 550;
+  color: var(--navy);
+}
+.loan-total {
+  border-top: 1px solid var(--gray);
+  padding-top: 12px;
+  font-size: 0.89rem;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+.loan-total strong {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.schedule-toggle {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  font-weight: 550;
+  font-size: 1rem;
+  color: var(--navy);
+}
+.schedule-toggle[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.repayments {
+  min-width: 0;
+}
+.repayments .section-row {
+  margin-bottom: 12px;
+}
+.repayments table {
+  width: 100%;
+  font-size: 0.87rem;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.repayments td,
+.repayments th {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--gray);
+}
+.repayments th {
+  background: #edf0f3;
+  font-weight: 550;
+  color: var(--navy);
+}
+.mortgage-mini .mortgage-panels {
+  grid-template-columns: minmax(0, 1fr);
+}
+.mortgage-mini .mortgage-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 24px;
+}
+.mortgage-mini .section-row {
+  grid-column: 1/-1;
+  margin-bottom: 0;
+}
+.mortgage-mini .loan-input {
+  margin: 0;
+}
+.mortgage-mini .loan-input label {
+  font-size: 0.84rem;
+  flex-direction: column;
+  align-items: start;
+}
+.mortgage-mini .loan-value {
+  max-width: 100%;
+  width: 100%;
+}
+.mortgage-mini .loan-value input {
+  width: 100%;
+}
+@media (max-width: 1000px) {
+  .sell-layout,
+  .contact-layout,
+  .booking-layout {
+    gap: 26px;
+  }
+  .booking-layout .form-grid,
+  .sell-layout .form-grid,
+  .contact-layout .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .slot-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .breakdown {
+    flex-direction: column;
+  }
+  .breakdown-key {
+    width: 100%;
+  }
+  .mortgage-inputs {
+    align-self: start;
+  }
+}
+@media (max-width: 780px) {
+  .editorial-split,
+  .sell-layout,
+  .contact-layout,
+  .quiz,
+  .quiz-send,
+  .booking-layout,
+  .mortgage-panels {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+  .narrow-page,
+  .legal-copy {
+    padding-block: 38px 70px;
+  }
+  .sell-layout > div:first-child {
+    position: static;
+  }
+  .sell-layout .editorial-photo {
+    display: none;
+  }
+  .sell-layout .inline-icon {
+    margin-bottom: 0;
+  }
+  .quiz {
+    gap: 0;
+  }
+  .quiz-photo {
+    min-height: 185px;
+  }
+  .quiz-photo h1 {
+    padding: 24px;
+  }
+  .quiz-body {
+    gap: 25px;
+  }
+  .choice-list button {
+    padding: 10px;
+    font-size: 0.83rem;
+  }
+  .quiz-results > .section-row {
+    flex-direction: column;
+  }
+  .page-intro p,
+  .sell-layout > div > p,
+  .contact-layout > div > p {
+    font-size: 0.94rem;
+  }
+  .page-intro {
+    margin-bottom: 25px;
+  }
+  .contact-layout .leaflet-map {
+    height: 225px;
+  }
+  .slot-grid button {
+    font-size: 0.8rem;
+  }
+  .loan-input label {
+    font-size: 0.85rem;
+  }
+  .loan-value {
+    width: 46%;
+  }
+  .loan-value input[type="number"] {
+    width: 100%;
+  }
+  .mortgage-mini .mortgage-inputs {
+    grid-template-columns: 1fr;
+  }
+  .mortgage-mini .loan-input label {
+    flex-direction: row;
+    align-items: center;
+  }
+  .mortgage-mini .loan-value {
+    width: 53%;
+  }
+  .loan-total {
+    font-size: 0.81rem;
+  }
+  .payment-total strong {
+    font-size: 1.61rem;
+  }
+  .breakdown-key button {
+    font-size: 0.8rem;
+  }
+  .mortgage-inputs,
+  .mortgage-results {
+    padding: 17px;
+  }
+}
+@media (max-width: 415px) {
+  .quiz-body .amenities-checks {
+    grid-template-columns: 1fr;
+  }
+  .quiz-body .progress-label {
+    display: grid;
+    gap: 8px;
+  }
+  .quiz-body progress {
+    width: 100%;
+  }
+  .quiz-actions .btn {
+    padding-inline: 10px;
+  }
+}
